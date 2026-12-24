@@ -56,13 +56,19 @@ aside h2{font-size:18px;margin:0}#status{font-size:13px;color:var(--soft);margin
 .posts h3{font-size:16px;margin:0}.posts p{margin:6px 0 0;white-space:pre-wrap}.posts small{font-size:12px;color:var(--soft)}.posts .plain{font-size:13px;margin-top:8px;border-color:var(--line)}
 dialog{border:2px solid var(--ink);border-radius:6px;color:var(--ink);background:var(--paper);padding:22px;width:min(380px,calc(100% - 32px))}dialog::backdrop{background:#1f2a4488}
 dialog h2{margin:0 0 12px;font-size:20px}dialog canvas{width:120px;height:180px;image-rendering:pixelated;display:block;margin:0 auto 14px;background:#c9d8ea;border-radius:6px}
-.plate{position:absolute;left:0;top:0;width:0;height:0;display:flex;justify-content:center;align-items:center}.plate b,.tag b,#roomName{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}.plate b{white-space:nowrap;font-size:15px;line-height:1.3;background:#fff8e8;border:2px solid #5a3b2c;border-radius:3px;padding:1px 8px}
+.plate{position:absolute;left:0;top:0;width:0;height:0;display:flex;justify-content:center;align-items:center}.plate b,.tag b,#roomName,#giftTitle,#toast p,#near,.note,#status,#log b,.posts small,#gifts small,.peek{font-family:"Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif}.plate b{white-space:nowrap;font-size:15px;line-height:1.3;background:#fff8e8;border:2px solid #5a3b2c;border-radius:3px;padding:1px 8px}
 #roomName{position:absolute;left:50%;top:12px;transform:translateX(-50%);z-index:1000;background:#fff8e8;border:2px solid #5a3b2c;border-radius:4px;padding:4px 16px;font-weight:700;white-space:nowrap}
 .peek{position:absolute;left:0;top:0;z-index:998;width:0;height:0;display:flex;align-items:flex-end;justify-content:center}.peek button{flex:none;width:220px;text-align:left;background:#fff8e8;border:2px solid #5a3b2c;border-radius:4px;padding:8px 12px;font-size:14px;pointer-events:auto}.peek span{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.peek .more{color:var(--red);font-weight:700;margin-top:4px}
 #boardBox{width:min(820px,calc(100% - 24px));max-height:calc(100dvh - 32px);background:#a87549;border-color:#5a3b2c;padding:18px}#boardBox h2{color:#fff;margin:0}.boardTop{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:16px;position:sticky;top:-18px;margin:-18px -18px 0;padding:14px 18px;background:#7a4f2e;z-index:1}.boardTop h2{flex:1}
 #bigPosts{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px;align-items:start;margin-top:18px}#bigPosts li{background:#fffdf4;border:0;padding:22px 14px 14px;position:relative}#bigPosts li::before{content:"";position:absolute;top:7px;left:calc(50% - 4px);width:8px;height:8px;background:var(--red)}#bigErr{background:#fff;padding:8px 12px}
+#toast{position:absolute;left:50%;top:60px;transform:translateX(-50%);z-index:1001;width:max-content;max-width:calc(100% - 24px);background:#fff;border:2px solid var(--ink);border-radius:6px;padding:12px 16px;text-align:center}#toast p{margin:0}#toast .row{margin-top:10px}.note .two{display:flex;gap:6px;justify-content:center}
+#duelBox{width:min(460px,calc(100% - 24px));text-align:center}#duelBox canvas{width:100%;height:auto;aspect-ratio:2/1;margin-bottom:10px}#duelText{min-height:26px;margin:0 0 12px;font-weight:700}.names{display:flex;justify-content:space-between;font:700 14px "Malgun Gothic","Apple SD Gothic Neo","Noto Sans KR",sans-serif;margin-bottom:6px}
+.hands{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.hands button{background:#fff;border:2px solid var(--ink);border-radius:4px;padding:8px 0;min-height:76px}.hands button:hover{background:var(--snow)}.hands span{display:block;font-size:30px;line-height:1.3;font-family:"Segoe UI Emoji","Apple Color Emoji",sans-serif}
+#hit{width:100%;min-height:92px;font-size:24px;touch-action:manipulation;user-select:none;-webkit-user-select:none}#hit:active{background:#7f2419}
+#giftBox{width:min(620px,calc(100% - 24px));max-height:calc(100dvh - 32px)}#giftBox form{display:grid;gap:10px}#giftBox label{margin:0}#giftBox .lead{margin:0 0 14px}#giftBox canvas{width:72px;height:72px;margin:0}
+#gifts{list-style:none;margin:16px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}#gifts li{display:grid;grid-template-columns:72px 1fr;gap:4px 14px;align-items:start;background:#fff;border:2px solid var(--line);border-radius:4px;padding:12px;overflow-wrap:anywhere}#gifts p{margin:4px 0 0;white-space:pre-wrap}#gifts small{display:block;font-size:12px;color:var(--soft)}#gifts button{font-size:14px;margin-top:8px}#gifts .none{display:block}
 @media(max-width:860px){#steps{grid-template-columns:1fr}}
-@media(max-width:760px){.portrait{display:grid;grid-template-columns:80px 1fr;gap:6px 14px;align-items:center;padding:10px 14px}.portrait canvas{grid-row:span 2}.portrait button{margin:0}aside h2{display:none}.tabs{margin-top:4px}.tools{left:8px;bottom:8px}#app{grid-template-columns:1fr;grid-template-rows:55% 45%}aside{border-left:0;border-top:2px solid var(--line)}aside header{padding:6px 14px}
+@media(max-width:760px){.portrait{display:grid;grid-template-columns:80px 1fr;gap:6px 14px;align-items:center;padding:10px 14px}.portrait canvas{grid-row:span 2}.portrait button{margin:0}aside h2{display:none}.tabs{margin-top:4px}.tools{left:8px;bottom:8px;gap:6px}.tools button{font-size:14px;padding:4px 9px}#app{grid-template-columns:1fr;grid-template-rows:55% 45%}aside{border-left:0;border-top:2px solid var(--line)}aside header{padding:6px 14px}
 #lobby{place-items:start center}#lobby form{grid-template-columns:1fr;gap:18px}.portrait canvas{width:80px;height:130px;margin:0}h1{font-size:25px}}
 </style>
 </head>
@@ -75,7 +81,7 @@ dialog h2{margin:0 0 12px;font-size:20px}dialog canvas{width:120px;height:180px;
     <div id="steps"></div><button class="primary" id="enter">마을로 들어가기</button><p class="err" id="lobbyErr" role="alert"></p></div>
 </form></main>
 <div id="app" hidden>
-  <section id="stage" aria-label="마을. 방향키를 누르거나 가고 싶은 곳을 눌러 걸어요"><canvas id="view"></canvas><div id="tags"></div><div id="roomName" hidden></div><div class="tools"><button type="button" id="leave" hidden>밖으로 나가기</button><button type="button" id="makeSnow">눈사람 만들기</button><button type="button" id="change">캐릭터 바꾸기</button></div></section>
+  <section id="stage" aria-label="마을. 방향키를 누르거나 가고 싶은 곳을 눌러 걸어요"><canvas id="view"></canvas><div id="tags"></div><div id="roomName" hidden></div><div id="toast" role="alert" hidden></div><div class="tools"><button type="button" id="leave" hidden>밖으로 나가기</button><button type="button" id="makeSnow">눈사람 만들기</button><button type="button" id="openGifts" hidden>선물과 편지</button><button type="button" id="near" hidden></button><button type="button" id="change">캐릭터 바꾸기</button></div></section>
   <aside><header><h2>VBS팀 마을</h2><p id="status" role="status"></p><div class="tabs"><button type="button" id="tabChat" aria-pressed="true">대화</button><button type="button" id="tabBoard" aria-pressed="false">게시판</button></div></header>
     <div class="panel" id="talk">
     <ul id="log" aria-live="polite"></ul>
@@ -85,6 +91,10 @@ dialog h2{margin:0 0 12px;font-size:20px}dialog canvas{width:120px;height:180px;
       <p class="err" id="boardErr" role="alert" hidden></p><ul id="posts" class="posts"></ul></div></aside>
 </div>
 <dialog id="boardBox" aria-labelledby="boardTitle"><div class="boardTop"><h2 id="boardTitle">마을 게시판</h2><button type="button" class="plain" id="bigWrite">글쓰기</button><button type="button" class="plain" id="bigClose">닫기</button></div><p class="err" id="bigErr" role="alert" hidden></p><ul id="bigPosts" class="posts"></ul></dialog>
+<dialog id="duelBox" aria-labelledby="duelTitle"><h2 id="duelTitle"></h2><div class="names"><span id="duelMe"></span><span id="duelFoe"></span></div><canvas id="duelView" width="120" height="60" role="img" aria-label="대결 장면"></canvas><p id="duelText" role="status"></p>
+<div class="hands" id="hands"><button type="button"><span>✌️</span>가위</button><button type="button"><span>✊</span>바위</button><button type="button"><span>🖐️</span>보</button></div><button type="button" class="primary" id="hit">때리기!</button><div class="row" id="duelEnd"><button type="button" class="plain" id="duelClose">닫기</button><button type="button" class="primary" id="again">한 번 더</button></div></dialog>
+<dialog id="giftBox" aria-labelledby="giftTitle"><div class="boardless"><h2 id="giftTitle"></h2><p class="lead">집에 들어온 사람은 누구나 열어 볼 수 있어요.</p></div><div class="row" id="giftTop"><button type="button" class="plain" id="giftClose">닫기</button><button type="button" class="primary" id="giftNew">선물·편지 두고 가기</button></div>
+<form id="giftForm" hidden><div id="giftSteps"></div><canvas id="giftFace" width="24" height="24" role="img" aria-label="고른 선물 미리보기"></canvas><label>전할 말<textarea id="giftBody" maxlength="500"></textarea></label><div class="row"><button type="button" class="plain" id="giftCancel">그만두기</button><button class="primary" id="giftSave">두고 가기</button></div></form><p class="err" id="giftErr" role="alert" hidden></p><ul id="gifts"></ul></dialog>
 <dialog id="snowBox" aria-labelledby="snowTitle"><form method="dialog"><h2 id="snowTitle">눈사람 만들기</h2><canvas id="snowFace" width="24" height="36" role="img" aria-label="눈사람 미리보기"></canvas><div id="snowSteps"></div><p class="err" id="snowErr" role="alert"></p><div class="row"><button class="plain" value="no">닫기</button><button type="button" class="primary" id="snowGo">여기에 만들기</button></div></form></dialog>
 <script>
 // ───────── 여기 두 줄만 채우면 팀원과 연결돼요 ─────────
@@ -232,6 +242,23 @@ function drawSnowman(g,x,y,hat,scarf,grow) {
   if (hat === 4) { r('#e6ac35',-5,-25,10,2); r('#e6ac35',-5,-28,2,3); r('#e6ac35',-1,-28,2,3); r('#e6ac35',3,-28,2,3); }
 }
 
+/* 선물과 편지 */
+const GIFTS=['편지','곰인형','케이크','꽃다발','책','따뜻한 커피','초콜릿','장갑','오르골','별'];
+function drawGift(g,x,y,kind,open){ // x는 가운데, y는 바닥, 크기는 24칸 안쪽
+  const r=(c,dx,dy,w,h)=>{g.fillStyle=c;g.fillRect(x+dx,y+dy,w,h);},red='#c8402f',gold='#e6ac35',ink='#1f2a44',br='#8a5a3c';
+  if(kind===0){r('#8d93a1',-9,-13,18,13);r(open?'#fffdf4':'#f6ecd9',-8,-12,16,11);if(open)for(let i=0;i<3;i++)r('#53607c',-5,-10+i*3,i===2?6:10,1);else{for(let i=0;i<7;i++){r('#c9b48f',-8+i,-12+i,1,1);r('#c9b48f',7-i,-12+i,1,1);}r(red,-2,-7,4,3);}return;}
+  if(!open){const c=[red,'#3b7a57','#34508f','#7d5a9e'][kind%4];r(c,-8,-12,16,12);r('#0002',-8,-2,16,2);r('#ffffff30',-9,-14,18,4);r(c,-9,-14,18,3);r(gold,-2,-14,4,14);r(gold,-6,-18,5,4);r(gold,1,-18,5,4);r(c,-4,-17,2,2);r(c,2,-17,2,2);return;}
+  if(kind===1){r(br,-7,-20,4,4);r(br,3,-20,4,4);r(br,-6,-19,12,9);r(br,-7,-10,14,9);r('#c98d62',-3,-14,6,4);r('#c98d62',-4,-8,8,6);r(ink,-4,-16,2,2);r(ink,2,-16,2,2);r(ink,-1,-14,2,1);r(br,-8,-2,5,2);r(br,3,-2,5,2);}
+  if(kind===2){r('#fff',-9,-10,18,9);r('#e58fb0',-9,-10,18,3);r('#e58fb0',-7,-7,2,2);r('#e58fb0',1,-7,2,2);r('#8d93a1',-10,-1,20,1);for(const a of [-5,0,5]){r(gold,a-1,-15,2,5);r(red,a-1,-17,2,2);}}
+  if(kind===3){r('#f6ecd9',-5,-10,10,10);r(red,-5,-5,10,2);r('#3b7a57',-7,-13,14,4);for(const [a,b,c] of [[-8,-17,red],[-2,-20,gold],[4,-17,'#e58fb0'],[-4,-15,'#fff'],[1,-15,'#7d5a9e']]){r(c,a,b,5,5);r('#fff8',a+1,b+1,2,2);}}
+  if(kind===4){r('#34508f',-8,-18,16,17);r('#fff',-6,-3,14,2);r(gold,-5,-15,10,2);r(gold,-5,-11,7,1);r('#1f2a44',-8,-18,2,17);}
+  if(kind===5){r('#fff',-7,-12,12,12);r('#c3cfdf',-7,-2,12,2);r('#6b4a38',-6,-12,10,2);r('#fff',5,-10,4,2);r('#fff',7,-8,2,4);r('#fff',5,-5,4,2);r('#c3cfdf',-4,-18,1,4);r('#c3cfdf',0,-17,1,3);r('#c3cfdf',3,-19,1,4);}
+  if(kind===6){r('#5a3b2c',-8,-15,16,14);for(let i=0;i<6;i++)r('#7a5236',-7+i%3*5,-14+Math.floor(i/3)*6,4,5);r(gold,-8,-3,16,2);r(red,-8,-1,16,1);}
+  if(kind===7){for(const a of [-9,1]){r(red,a,-13,7,10);r(red,a+(a<0?6:-1),-10,3,4);r('#fff',a-0,-4,7,3);r('#fff',a+3,-10,1,3);r('#fff',a+2,-9,3,1);}}
+  if(kind===8){r('#7a4f2e',-9,-8,18,8);r(gold,-9,-8,18,1);r(gold,-2,-5,4,2);r('#fff',-3,-17,6,7);r('#f8d7bd',-2,-19,4,3);r('#e58fb0',-5,-11,10,3);r(ink,5,-18,1,5);r(ink,3,-14,3,2);}
+  if(kind===9){r(gold,-2,-20,4,18);r(gold,-9,-14,18,5);r(gold,-6,-9,12,4);r(gold,-7,-5,4,4);r(gold,3,-5,4,4);r('#fff1b8',-1,-17,2,8);}
+}
+
 /* 마을 */
 const W = 640, H = 400;
 const ground = document.createElement('canvas'); ground.width = W; ground.height = H;
@@ -296,6 +323,7 @@ function drawThing(g,o,now) {
     r(o.door,-9,-28,18,28); r('#0003',-9,-28,18,2); r('#f2b33d',5,-15,2,2);
     for (const a of [-38,22]) { r('#5a3b2c',a,-34,17,16); r('#ffdc83',a+2,-32,13,12); r('#5a3b2c',a+8,-32,1,12); }
     r('#eef4fa',-48,-2,34,3); r('#eef4fa',15,-2,33,3);
+    const left=gifts.filter(q=>q.house===o.i);if(left.some(q=>q.kind))drawGift(g,x+20,y+2,(left.find(q=>q.kind)).kind,false);if(left.some(q=>!q.kind))drawGift(g,x-20,y+2,0,false);
   } else if (o.t==='van') {
     r('#c8402f',-39,-38,78,30); r('#f6ecd9',-39,-24,78,6); r('#eef4fa',-37,-41,74,4);
     r('#1f2a44',-33,-35,40,20); r('#ffdc83',-31,-33,36,16);
@@ -309,6 +337,8 @@ function drawThing(g,o,now) {
   } else if (o.t==='sign') {
     r('#6b4a38',-25,-16,4,16); r('#6b4a38',21,-16,4,16); r('#7a4f2e',-30,-52,60,40); r('#c99a6b',-27,-49,54,34); r('#eef4fa',-31,-54,62,3);
     posts.slice(0,8).forEach((p,i)=>{ const a=-25+(i%4)*13, b=-47+Math.floor(i/4)*16+(i%2); r(['#fffdf4','#ffe9a8','#d6ecf5','#f8d3d0'][p.id%4],a,b,11,13); r('#c8402f',a+5,b,2,2); r('#53607c',a+2,b+4,7,1); r('#53607c',a+2,b+7,5,1); r('#53607c',a+2,b+10,6,1); });
+  } else if (o.t==='gift') {
+    drawGift(g,x,y,o.kind,o.open);
   } else if (o.t==='fire') {
     r('#8d8078',-24,-40,48,40); r('#a89a90',-24,-40,48,3); for (let i=0;i<4;i++) r('#75695f',-24,-32+i*8,48,1);
     r('#5a3b2c',-27,-44,54,5); r('#26222e',-14,-24,28,24); const f=Math.floor(now/180)%2; r('#e2604f',-9,-13-f,18,13+f); r('#f2b33d',-6,-10+f,12,10-f); r('#fff1b8',-2,-6,4,6); r('#6b4a38',-11,-3,22,3);
@@ -364,7 +394,7 @@ function addPerson(p) {
   p.tag = document.createElement('b'); el.append(p.tag); $('tags').append(el);
   Object.assign(p,{el,dir:'down',walk:0,vx:0,vy:0,ox:0,oy:0,trail:[],room:p.room??-1,seen:Date.now()}); people.set(p.id,p); return p;
 }
-function removePerson(id) { const p=people.get(id); if(p&&p!==me){p.el.remove();people.delete(id);setStatus();} }
+function removePerson(id) { const p=people.get(id); if(p&&p!==me){p.el.remove();people.delete(id);setStatus();if(note?.o===p)closeNote();foeGone(id);} }
 function say(p,text) {
   p.bubble?.remove(); clearTimeout(p.timer);
   const b=document.createElement('div'); b.className='bubble'; b.textContent=text; p.el.prepend(b); p.bubble=b;
@@ -410,6 +440,9 @@ function receive(m) {
   if(m.type==='bye')return removePerson(m.id);
   if(m.type==='board')return soon('board',loadBoard);
   if(m.type==='snow')return soon('snow',loadSnow);
+  if(m.type==='gift')return soon('gift',loadGifts);
+  if(m.type==='duel')return duelMessage(m);
+  if(m.type==='cheer'){const p=people.get(m.from);if(p&&p!==me&&CHEER[m.k])say(p,CHEER[m.k]);return;}
   if(m.type==='chat'){const p=people.get(m.from);if(p&&p!==me)say(p,String(m.row?.body??'').slice(0,200));return addMessage(m.row);}
   const q=m.p; if(m.type!=='state'||!q||typeof q.id!=='string'||q.id===me.id)return;
   let p=people.get(q.id);
@@ -422,7 +455,7 @@ function receive(m) {
   p.tx=finite(q.tx,-3000,3000);p.ty=finite(q.ty,-3000,3000);p.seen=Date.now();
   setStatus(); if(m.hello)announce(false);
 }
-const ERR={wrong_code:'입장 코드가 달라요. 다시 확인해 주세요.',too_many_mine:'눈사람은 한 사람이 5개까지 만들 수 있어요. 내 눈사람을 눌러 하나 치워 주세요.',too_many_all:'마을에 눈사람이 가득 찼어요. 하나 치운 뒤 다시 만들어 주세요.',missing:'저장 공간에 새 기능이 아직 없어요. supabase-update-2.sql을 먼저 실행해 주세요.'};
+const ERR={wrong_code:'입장 코드가 달라요. 다시 확인해 주세요.',too_many_mine:'눈사람은 한 사람이 5개까지 만들 수 있어요. 내 눈사람을 눌러 하나 치워 주세요.',too_many_all:'마을에 눈사람이 가득 찼어요. 하나 치운 뒤 다시 만들어 주세요.',gift_mine:'한 집에는 한 사람이 8개까지 둘 수 있어요. 전에 둔 것을 하나 가져간 뒤 다시 해 주세요.',gift_full:'이 집은 선물로 가득 찼어요.',missing:'저장 공간에 새 기능이 아직 없어요. supabase-update-2.sql을 먼저 실행해 주세요.',missingGift:'선물을 둘 저장 공간이 아직 없어요. supabase-update-3.sql을 먼저 실행해 주세요.'};
 const timers={};function soon(k,fn){clearTimeout(timers[k]);timers[k]=setTimeout(fn,300);}
 async function connect(code) {
   if(!online){
@@ -431,18 +464,19 @@ async function connect(code) {
     bc.onmessage=e=>receive(e.data); send=m=>bc.postMessage(m); loadHistory=async()=>read();
     saveMessage=async body=>{const row={id:crypto.randomUUID(),name:me.name,body,created_at:new Date().toISOString()};localStorage.setItem(KEY,JSON.stringify([...read(),row].slice(-50)));return row;};
     const all=k=>{try{return JSON.parse(localStorage.getItem('team-village-'+k))||[]}catch{return[]}}, put=(k,v)=>localStorage.setItem('team-village-'+k,JSON.stringify(v));
-    const table=k=>({list:async()=>all(k).map(r=>({...r,mine:r.owner===owner})),add:async r=>{const rows=all(k);if(k==='snow'&&rows.filter(x=>x.owner===owner).length>=5)throw Error(ERR.too_many_mine);put(k,[...rows,{...r,id:Date.now(),name:me.name,owner,created_at:new Date().toISOString()}]);},del:async id=>put(k,all(k).filter(r=>r.id!==id||r.owner!==owner))});
-    api={post:table('post'),snow:table('snow')};api.post.list=async()=>all('post').map(r=>({...r,mine:r.owner===owner})).reverse();
+    const table=k=>({list:async()=>all(k).map(r=>({...r,mine:r.owner===owner})),add:async r=>{const rows=all(k);if(k==='snow'&&rows.filter(x=>x.owner===owner).length>=5)throw Error(ERR.too_many_mine);if(k==='gift'&&rows.filter(x=>x.owner===owner&&x.house===r.house).length>=8)throw Error(ERR.gift_mine);put(k,[...rows,{...r,id:Date.now(),name:me.name,owner,created_at:new Date().toISOString()}]);},del:async id=>put(k,all(k).filter(r=>r.id!==id||r.owner!==owner))});
+    api={post:table('post'),snow:table('snow'),gift:table('gift')};api.gift.list=async()=>all('gift').map(r=>({...r,mine:r.owner===owner})).reverse();api.post.list=async()=>all('post').map(r=>({...r,mine:r.owner===owner})).reverse();
     return;
   }
   let role=''; try{role=JSON.parse(atob(SUPABASE_KEY.split('.')[1])).role}catch{}
   if(SUPABASE_KEY.startsWith('sb_secret_')||role==='service_role')throw Error('비밀 키가 들어 있어요. 공개용 키로 바꾸고, 이 비밀 키는 Supabase에서 폐기해 주세요.');
   if(!window.supabase)await new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.121.0/dist/umd/supabase.js';s.onload=ok;s.onerror=()=>{s.remove();no(Error('연결 도구를 불러오지 못했어요. 인터넷을 확인해 주세요.'));};document.head.append(s);});
   const db=window.supabase.createClient(SUPABASE_URL,SUPABASE_KEY,{auth:{persistSession:false}});
-  const rpc=async(fn,args)=>{const {data,error}=await db.rpc(fn,{p_code:code,...args});if(error){const k=error.code==='PGRST202'?'missing':Object.keys(ERR).find(k=>error.message.includes(k));throw Error(ERR[k]||'저장 공간에 연결하지 못했어요. ('+error.message+')');}return data;};
+  const rpc=async(fn,args)=>{const {data,error}=await db.rpc(fn,{p_code:code,...args});if(error){const k=error.code==='PGRST202'?(fn.includes('gift')?'missingGift':'missing'):Object.keys(ERR).find(k=>error.message.includes(k));throw Error(ERR[k]||'저장 공간에 연결하지 못했어요. ('+error.message+')');}return data;};
   const mine=(fn,args)=>rpc(fn,{p_owner:owner,...args});
   api={post:{list:()=>mine('village_post_list'),add:r=>mine('village_post_add',{p_name:me.name,p_title:r.title,p_body:r.body}),del:id=>mine('village_post_delete',{p_id:id})},
-    snow:{list:()=>mine('village_snow_list'),add:r=>mine('village_snow_add',{p_name:me.name,p_x:r.x,p_y:r.y,p_hat:r.hat,p_scarf:r.scarf}),del:id=>mine('village_snow_delete',{p_id:id})}};
+    snow:{list:()=>mine('village_snow_list'),add:r=>mine('village_snow_add',{p_name:me.name,p_x:r.x,p_y:r.y,p_hat:r.hat,p_scarf:r.scarf}),del:id=>mine('village_snow_delete',{p_id:id})},
+    gift:{list:()=>mine('village_gift_list'),add:r=>mine('village_gift_add',{p_name:me.name,p_house:r.house,p_kind:r.kind,p_body:r.body}),del:id=>mine('village_gift_delete',{p_id:id})}};
   loadHistory=()=>rpc('village_history'); saveMessage=async body=>(await rpc('village_send',{p_name:me.name,p_body:body}))[0];
   await loadHistory();
   // 채널 이름에 입장 코드를 섞어, 코드를 모르면 찾을 수 없게 해요
@@ -450,7 +484,7 @@ async function connect(code) {
   const ch=db.channel('village-'+[...new Uint8Array(hash)].map(b=>b.toString(16).padStart(2,'0')).join(''));
   ch.on('broadcast',{event:'m'},e=>receive(e.payload)); send=m=>{if(linked)ch.send({type:'broadcast',event:'m',payload:m});};
   await new Promise((ok,no)=>{let first=true;const t=setTimeout(()=>{db.removeChannel(ch);no(Error('실시간 연결이 늦어지고 있어요. 잠시 뒤 다시 눌러 주세요.'));},15000);
-    ch.subscribe(s=>{linked=s==='SUBSCRIBED';if(linked){clearTimeout(t);if(first){first=false;ok();}else{announce(true);refresh();loadBoard();loadSnow();}}setStatus();});});
+    ch.subscribe(s=>{linked=s==='SUBSCRIBED';if(linked){clearTimeout(t);if(first){first=false;ok();}else{announce(true);refresh();loadBoard();loadSnow();loadGifts();}}setStatus();});});
 }
 
 /* 대화 */
@@ -527,7 +561,7 @@ async function loadSnow(){
   let rows;try{rows=await api.snow.list();}catch{return;}
   const old=new Map(snowmen.map(s=>[s.id,s]));
   snowmen=rows.map(s=>({...s,...settle(s),t:'snowman',born:old.get(s.id)?.born??(snowReady?performance.now():0)}));snowReady=true;
-  if(note&&!snowmen.some(s=>s.id===note.o.id))closeNote();
+  if(note?.o.t==='snowman'&&!snowmen.some(s=>s.id===note.o.id))closeNote();
 }
 // 새로 지은 집과 겹치는 예전 눈사람은 집 앞으로 옮겨 보여 줘요
 const atDoor=(x,y)=>HOUSES.some(h=>Math.abs(x-h.x)<20&&y>=h.y&&y<h.y+26);
@@ -551,6 +585,166 @@ $('snowGo').onclick=async()=>{
   $('snowGo').disabled=false;
 };
 
+/* 집에 두는 선물과 편지 */
+let gifts=[];const giftPick=[0];
+// 이 브라우저에서 열어 본 것
+const opened=new Set((()=>{try{return JSON.parse(localStorage.getItem('team-village-opened'))||[]}catch{return[]}})());
+const isOpen=q=>q.mine||opened.has(q.id);
+const giftError=m=>{$('giftErr').textContent=m||'';$('giftErr').hidden=!m;};
+async function loadGifts(){
+  try{gifts=await api.gift.list();giftError();}catch(e){giftError(e.message);return;}
+  if($('giftBox').open)fillGifts();
+}
+// 깔개 위에 최근 것부터 10개를 늘어놓아요
+const giftThings=()=>gifts.filter(q=>q.house===me.room).slice(0,10).map((q,i)=>({t:'gift',x:97+i%4*16,y:112+Math.floor(i/4)*9,kind:q.kind,open:isOpen(q)}));
+function fillGifts(){
+  const list=gifts.filter(q=>q.house===me.room);
+  $('gifts').replaceChildren(...list.map(q=>{
+    const li=document.createElement('li'),c=document.createElement('canvas'),box=document.createElement('div'),h=document.createElement('b'),s=document.createElement('small'),open=isOpen(q);
+    c.width=c.height=24;drawGift(c.getContext('2d'),12,22,q.kind,open);c.setAttribute('aria-hidden','true');
+    h.textContent=!q.kind?'편지':open?GIFTS[q.kind]||'선물':'포장된 선물';
+    s.textContent=q.name+' · '+new Date(q.created_at).toLocaleString('ko-KR',{month:'numeric',day:'numeric',hour:'numeric',minute:'2-digit'});box.append(h,s);
+    const b=document.createElement('button');b.type='button';b.className='plain';
+    if(open){if(q.body){const p=document.createElement('p');p.textContent=q.body;box.append(p);}}
+    else{b.textContent=q.kind?'열어 보기':'편지 읽기';b.onclick=()=>{opened.add(q.id);try{localStorage.setItem('team-village-opened',JSON.stringify([...opened].slice(-600)));}catch{}fillGifts();};box.append(b);}
+    if(q.mine){b.textContent='다시 가져가기';twice(b,'정말 가져갈까요?',async()=>{b.disabled=true;try{await api.gift.del(q.id);send({type:'gift'});await loadGifts();}catch(e){b.disabled=false;giftError(e.message);}});box.append(b);}
+    li.append(c,box);return li;}));
+  if(!list.length){const li=document.createElement('li');li.className='none';li.textContent='아직 아무것도 없어요. 첫 선물을 두고 가 보세요.';$('gifts').append(li);}
+}
+const giving=on=>{$('giftForm').hidden=!on;$('giftTop').hidden=on;if(on)drawGiftSteps();};
+function openGifts(){if(me.room<0)return;held.clear();steer();giving(false);giftError();$('giftTitle').textContent=HOUSES[me.room].name+' 집 선물과 편지';fillGifts();$('giftBox').showModal();loadGifts();}
+$('openGifts').onclick=openGifts;$('giftClose').onclick=()=>$('giftBox').close();$('giftNew').onclick=()=>giving(true);$('giftCancel').onclick=()=>giving(false);
+$('giftForm').onsubmit=async e=>{
+  e.preventDefault();const body=$('giftBody').value.trim(),kind=giftPick[0];if($('giftSave').disabled)return;
+  if(!kind&&!body){giftError('편지에 전할 말을 적어 주세요.');return;}
+  $('giftSave').disabled=true;
+  try{await api.gift.add({house:me.room,kind,body});$('giftBody').value='';giving(false);send({type:'gift'});await loadGifts();}catch(err){giftError(err.message);}
+  $('giftSave').disabled=false;
+};
+
+/* 대결: 가위바위보와 연타 */
+const GAMES={rps:'가위바위보',mash:'연타 대결'},HANDS=['가위','바위','보'],ICONS=['✌️','✊','🖐️'],CHEER=['이겼다!','졌다…','비겼다!'],MASH=6000;
+let duel=null,duelTimer=0;
+const later=(ms,fn)=>{clearTimeout(duelTimer);duelTimer=setTimeout(fn,ms);};
+const tell=(act,more)=>duel&&send({type:'duel',act,id:duel.id,from:me.id,to:duel.foe.id,...more});
+function toast(text,...buttons){
+  const box=$('toast');box.replaceChildren();box.hidden=!text;if(!text)return;
+  const p=document.createElement('p'),row=document.createElement('div');p.textContent=text;row.className='row';if(buttons.length===1)row.style.gridTemplateColumns='1fr';
+  for(const [label,fn,main] of buttons){const b=document.createElement('button');b.type='button';b.className=main?'primary':'plain';b.textContent=label;b.onclick=fn;row.append(b);}
+  box.append(p,row);
+}
+function notice(text){toast(text,['확인',()=>toast()]);}
+function dropDuel(text){clearTimeout(duelTimer);duel=null;if($('duelBox').open)$('duelBox').close();text?notice(text):toast();}
+function ask(foe,game){
+  if(duel&&duel.phase!=='done')return;
+  closeNote();if($('duelBox').open)$('duelBox').close();
+  if(!people.has(foe.id)||foe.room!==me.room){duel=null;return notice(foe.name+'님이 지금 여기에 없어요.');}
+  duel={id:crypto.randomUUID(),foe,game,phase:'ask'};tell('ask',{game});
+  toast(`${foe.name}님의 대답을 기다리고 있어요.`,['신청 취소',()=>{tell('cancel');dropDuel();}]);
+  later(20000,()=>{tell('cancel');dropDuel(foe.name+'님이 대답하지 않았어요.');});
+}
+function duelMessage(m){
+  if(m.to!==me.id||typeof m.id!=='string')return;
+  const foe=people.get(m.from);if(!foe||foe===me)return;
+  if(m.act==='ask'){
+    if(!Object.hasOwn(GAMES,m.game))return;
+    // 둘이 동시에 신청했으면 한쪽 신청으로 바로 시작해요
+    if(duel?.phase==='ask'&&duel.foe===foe){if(me.id<foe.id)return;duel.id=m.id;duel.game=m.game;tell('yes');return startDuel();}
+    const busy=(duel&&duel.phase!=='done')||[...document.querySelectorAll('dialog[open]')].some(d=>d.id!=='duelBox');
+    if(busy||foe.room!==me.room)return send({type:'duel',act:'busy',id:m.id,from:me.id,to:foe.id});
+    if($('duelBox').open)$('duelBox').close();closeNote();
+    duel={id:m.id,foe,game:m.game,phase:'asked'};
+    toast(`${foe.name}님이 ${GAMES[m.game]}를 신청했어요!`.replace('대결를','대결을'),['거절',()=>{tell('no');dropDuel();}],['받아들이기',()=>{tell('yes');startDuel();},true]);
+    return later(22000,()=>dropDuel());
+  }
+  if(!duel||m.id!==duel.id||foe!==duel.foe)return;
+  if(m.act==='cancel'&&duel.phase==='asked')return dropDuel(foe.name+'님이 신청을 취소했어요.');
+  if(duel.phase==='ask'){
+    if(m.act==='yes')startDuel();
+    if(m.act==='no')dropDuel(foe.name+'님이 다음에 하자고 해요.');
+    if(m.act==='busy')dropDuel(foe.name+'님은 지금 다른 일을 하고 있어요.');
+    return;
+  }
+  if(duel.phase==='done')return;
+  if(m.act==='quit')return dropDuel(foe.name+'님이 대결을 그만뒀어요.');
+  if(m.act==='hand'&&duel.game==='rps'&&[0,1,2].includes(m.hand)&&Number.isInteger(m.round)){duel.theirs[m.round]??=m.hand;checkHands();}
+  if((m.act==='n'||m.act==='end')&&duel.game==='mash'&&Number.isInteger(m.n)&&m.n>=0){
+    const n=Math.min(m.n,150);if(n>duel.foeN){duel.foeN=n;duel.foeHit=performance.now();}
+    if(m.act==='end'){duel.foeEnd=n;checkMash();}
+  }
+}
+function foeGone(id){if(duel&&duel.foe.id===id){if(duel.phase==='done')$('again').hidden=true;else dropDuel(duel.foe.name+'님이 마을을 떠났어요.');}}
+function startDuel(){
+  toast();closeNote();document.querySelectorAll('dialog[open]').forEach(d=>d.close());held.clear();steer();
+  Object.assign(duel,{phase:'play',round:1,mine:{},theirs:{},n:0,foeN:0,meHit:0,foeHit:0,foeEnd:null,sent:0,won:null});
+  $('duelTitle').textContent=GAMES[duel.game];$('duelMe').textContent=me.name;$('duelFoe').textContent=duel.foe.name;
+  $('hands').hidden=duel.game!=='rps';$('hit').hidden=duel.game!=='mash';$('duelEnd').hidden=true;$('again').hidden=false;
+  $('duelBox').showModal();requestAnimationFrame(drawDuel);
+  if(duel.game==='rps')return askHand('무엇을 낼까요?');
+  const d=duel;$('hit').disabled=true;duel.go=performance.now()+3000;
+  const count=n=>{if(duel!==d)return;if(n){$('duelText').textContent=n+'초 뒤에 시작해요';return later(1000,()=>count(n-1));}
+    $('hit').disabled=false;$('hit').focus();$('duelText').textContent='지금이에요! 버튼을 마구 누르세요';d.phase='mash';d.go=performance.now();
+    later(MASH,()=>{if(duel!==d)return;$('hit').disabled=true;d.phase='wait';$('duelText').textContent='결과를 세고 있어요';tell('end',{n:d.n});checkMash();if(duel===d&&d.phase==='wait')later(6000,()=>dropDuel('상대와 연결이 끊겨 결과를 알 수 없어요.'));});};
+  count(3);
+}
+function askHand(text){$('duelText').textContent=text;for(const b of $('hands').children)b.disabled=false;const d=duel;later(20000,()=>{if(duel===d){tell('quit');dropDuel('시간이 지나 대결을 끝냈어요.');}});}
+[...$('hands').children].forEach((b,i)=>b.onclick=()=>{
+  if(!duel||duel.phase!=='play'||duel.mine[duel.round]!==undefined)return;
+  duel.mine[duel.round]=i;for(const x of $('hands').children)x.disabled=true;$('duelText').textContent=HANDS[i]+'! 상대를 기다리고 있어요';tell('hand',{hand:i,round:duel.round});checkHands();
+});
+function checkHands(){
+  const a=duel.mine[duel.round],b=duel.theirs[duel.round];if(a===undefined||b===undefined||duel.phase!=='play')return;
+  const k=(a-b+3)%3;duel.show=[a,b];
+  if(k===0){duel.round++;duel.phase='draw';$('duelText').textContent=`둘 다 ${HANDS[a]}! 비겼어요`;const d=duel;return later(1600,()=>{if(duel!==d)return;d.phase='play';d.show=null;askHand('다시 한 번! 무엇을 낼까요?');checkHands();});}
+  finish(k===1?0:1,`나는 ${HANDS[a]}, 상대는 ${HANDS[b]}. `);
+}
+function checkMash(){if(duel.phase!=='wait'||duel.foeEnd===null)return;finish(duel.n>duel.foeEnd?0:duel.n<duel.foeEnd?1:2,`${duel.n}대 ${duel.foeEnd}대. `);}
+function finish(k,text){
+  clearTimeout(duelTimer);duel.phase='done';duel.won=k;$('duelText').textContent=text+['내가 이겼어요!','아쉽게 졌어요.','비겼어요!'][k];
+  $('hands').hidden=$('hit').hidden=true;$('duelEnd').hidden=false;$('again').focus();say(me,CHEER[k]);send({type:'cheer',from:me.id,k});
+}
+function punch(){
+  if(!duel||duel.phase!=='mash')return;duel.n=Math.min(150,duel.n+1);duel.meHit=performance.now();
+  if(duel.meHit-duel.sent>250){duel.sent=duel.meHit;tell('n',{n:duel.n});}
+}
+$('hit').onpointerdown=e=>{e.preventDefault();punch();};
+$('duelBox').addEventListener('keydown',e=>{if($('hit').hidden||(e.code!=='Space'&&e.key!=='Enter'))return;e.preventDefault();if(!e.repeat)punch();});
+$('duelBox').addEventListener('cancel',e=>{e.preventDefault();closeDuel();});
+function closeDuel(){if(duel&&duel.phase!=='done')tell('quit');dropDuel();}
+$('duelClose').onclick=closeDuel;$('again').onclick=()=>duel&&ask(duel.foe,duel.game);
+function drawDuel(now){
+  if(!duel||!$('duelBox').open)return;
+  const g=$('duelView').getContext('2d'),r=(c,x,y,w,h)=>{g.fillStyle=c;g.fillRect(x,y,w,h);},d=duel,since=t=>t?now-t:999,still=calm.matches;
+  g.imageSmoothingEnabled=false;r('#c9d8ea',0,0,120,60);r('#eef4fa',0,48,120,12);
+  const a=since(d.meHit),b=since(d.foeHit),lunge=t=>!still&&t<110?12:0,shake=t=>!still&&t<140?(Math.floor(t/35)%2?2:-2):0;
+  const mash=d.game==='mash',gap=mash?16:0,mx=26+gap+lunge(a)+shake(b),fx=78-gap-lunge(b)+shake(a),hop=k=>d.phase==='done'&&d.won===k&&!still?Math.round(Math.abs(Math.sin(now/160))*6):0;
+  r('#1f2a4433',mx+1,51,14,3);r('#1f2a4433',fx+1,51,14,3);
+  g.drawImage(sprite(me.look,'right',lunge(a)?1:0),mx,27-hop(0));g.drawImage(sprite(d.foe.look,'left',lunge(b)?1:0),fx,27-hop(1));
+  const pow=(x,y)=>{r('#f2b33d',x-6,y-1,13,3);r('#f2b33d',x-1,y-6,3,13);r('#f2b33d',x-4,y-4,9,9);r('#fff',x-2,y-2,5,5);};
+  if(mash){if(a<110)pow(fx+4,40);if(b<110)pow(mx+12,40);
+    // 많이 맞을수록 체력이 줄어요
+    const bar=(x,n)=>{const w=Math.round(44*Math.max(0,1-n/70));r('#1f2a44',x-1,5,46,7);r('#fff',x,6,44,5);r(w<14?'#c8402f':'#3b7a57',x,6,w,5);};bar(4,d.foeN);bar(72,d.n);
+    if(d.phase==='mash'){const w=Math.round(60*Math.max(0,1-(now-d.go)/MASH));r('#f2b33d',30,56,w,2);}}
+  else if(d.show){g.font='18px "Segoe UI Emoji","Apple Color Emoji",sans-serif';g.textAlign='center';g.fillStyle='#1f2a44';g.fillText(ICONS[d.show[0]],34,21);g.fillText(ICONS[d.show[1]],86,21);}
+  requestAnimationFrame(drawDuel);
+}
+// 다른 캐릭터를 누르면 대결을 고를 수 있어요
+const NEAR=44,distTo=p=>Math.hypot(p.x-me.x,p.y-me.y);
+function openDuelMenu(p){
+  closeNote();const el=document.createElement('div'),box=document.createElement('div'),two=document.createElement('div');el.className='note';box.textContent=p.name+'님과 대결';two.className='two';
+  two.style='border:0;padding:0;max-width:none;background:none';
+  for(const k in GAMES){const b=document.createElement('button');b.type='button';b.textContent=GAMES[k];b.onclick=()=>ask(p,k);two.append(b);}
+  box.append(two);box.style.maxWidth='none';el.append(box);$('tags').append(el);note={el,o:p};
+}
+let nearest=null;
+function checkNear(){
+  let p=null;for(const q of people.values())if(q!==me&&q.room===me.room&&distTo(q)<NEAR&&(!p||distTo(q)<distTo(p)))p=q;
+  if(note&&people.has(note.o.id)&&(note.o.room!==me.room||distTo(note.o)>NEAR*1.6))closeNote();
+  if(duel&&['ask','asked'].includes(duel.phase)&&duel.foe.room!==me.room){tell(duel.phase==='ask'?'cancel':'no');dropDuel();}
+  if(p===nearest)return;nearest=p;$('near').hidden=!p;if(p)$('near').textContent=p.name+'님과 대결';
+}
+$('near').onclick=()=>nearest&&openDuelMenu(nearest);
+
 /* 입장 화면 */
 try{const s=JSON.parse(localStorage.getItem('team-village-me'));if(s){me.name=String(s.name||'').slice(0,12);me.look=cleanLook(s.look);}}catch{}
 $('name').value=me.name;$('codeRow').hidden=!online;$('code').required=online;
@@ -562,6 +756,7 @@ function stepper(parts,values,box,changed){
   });
   const draw=()=>{outs.forEach((o,i)=>o.textContent=parts[i][1][values()[i]]);changed();};return draw;
 }
+const drawGiftSteps=stepper([['종류',GIFTS]],()=>giftPick,$('giftSteps'),()=>{const c=$('giftFace').getContext('2d');c.clearRect(0,0,24,24);drawGift(c,12,22,giftPick[0],true);});
 const drawSnowSteps=stepper(SNOW,()=>snowPick,$('snowSteps'),snowPreview);
 const preview=stepper(PARTS,()=>me.look,$('steps'),drawFace);
 function drawFace(){const g=$('face').getContext('2d');g.clearRect(0,0,16,26);g.drawImage(sprite(me.look,'down',0),0,0);}
@@ -580,7 +775,7 @@ $('lobby').querySelector('form').onsubmit=async e=>{
   me.x=me.tx=270+Math.random()*100;me.y=me.ty=236+Math.random()*18;
   $('lobby').hidden=true;$('app').hidden=false;addPerson(me);me.tag.textContent=me.name;setStatus();
   $('log').innerHTML='<li class="empty">아직 대화가 없어요. 첫인사를 건네 보세요.</li>';
-  resize();announce(true);refresh();loadBoard();loadSnow();requestAnimationFrame(frame);
+  resize();announce(true);refresh();loadBoard();loadSnow();loadGifts();requestAnimationFrame(frame);
   setInterval(()=>{announce(false);for(const p of [...people.values()])if(p!==me&&Date.now()-p.seen>75000)removePerson(p.id);},15000);
   addEventListener('pagehide',()=>send({type:'bye',id:me.id}));addEventListener('pageshow',ev=>{if(ev.persisted)announce(true);});
 };
@@ -594,7 +789,7 @@ function goRoom(room){
   const h=HOUSES[room<0?me.room:room];closeNote();held.clear();
   if(room<0){me.x=h.x;me.y=h.y+12;me.dir='down';}else{me.x=RW/2;me.y=RH-18;me.dir='up';}
   Object.assign(me,{room,tx:me.x,ty:me.y,vx:0,vy:0,path:[],enter:null,trail:[]});
-  $('roomName').hidden=$('leave').hidden=room<0;$('makeSnow').hidden=room>=0;$('roomName').textContent=h.name+' 집';
+  $('roomName').hidden=$('leave').hidden=room<0;$('makeSnow').hidden=room>=0;$('openGifts').hidden=room<0;$('change').hidden=room>=0;$('roomName').textContent=h.name+' 집';
   resize();setStatus();announce(false);
 }
 $('leave').onclick=()=>goRoom(-1);
@@ -617,10 +812,12 @@ addEventListener('keydown',e=>{
 addEventListener('keyup',e=>{if(held.delete(e.code))steer();});
 addEventListener('blur',()=>{if(held.size){held.clear();steer();}});
 $('stage').onpointerdown=e=>{
-  if(e.target.closest('.tools,.note,.peek'))return;
+  if(e.target.closest('.tools,.note,.peek,#toast'))return;
   const b=$('stage').getBoundingClientRect(),x=(e.clientX-b.left)/scale+cam.x,y=(e.clientY-b.top)/scale+cam.y,hit=(o,w,h)=>Math.abs(x-o.x)<w&&y>o.y-h&&y<o.y+3;
   closeNote();held.clear();
-  if(me.room>=0){if(y>RH-16&&Math.abs(x-RW/2)<20)return walkTo(RW/2,RH-8,-1);return walkTo(Math.min(RW-8,Math.max(8,x)),Math.min(RH-4,Math.max(62,y)));}
+  const foe=[...people.values()].filter(p=>p!==me&&p.room===me.room).sort((a,b)=>b.y-a.y).find(p=>hit(p,9,27));
+  if(foe)return distTo(foe)<NEAR?openDuelMenu(foe):walkTo(foe.x+(me.x<foe.x?-20:20),foe.y);
+  if(me.room>=0){if(giftThings().some(o=>hit(o,9,18)))return openGifts();if(y>RH-16&&Math.abs(x-RW/2)<20)return walkTo(RW/2,RH-8,-1);return walkTo(Math.min(RW-8,Math.max(8,x)),Math.min(RH-4,Math.max(62,y)));}
   const snow=[...snowmen].sort((a,b)=>b.y-a.y).find(o=>hit(o,11,29));if(snow)return openNote(snow);
   if(hit(SIGN,31,55))return openBoard();
   const home=HOUSES.find(h=>hit(h,50,74));if(home)return walkTo(home.x,home.y+6,home.i);
@@ -635,7 +832,7 @@ const calm=matchMedia('(prefers-reduced-motion: reduce)');let last=0,lastSkate=0
 function frame(now){
   const dt=Math.min(.05,(now-last)/1000||0);last=now;
   for(const p of people.values())move(p,dt);
-  checkDoor();
+  checkDoor();checkNear();
   if(me.skate&&(me.vx||me.vy)&&now-lastSkate>1000){lastSkate=now;announce(false);}
   const inside=me.room>=0,ww=inside?RW:W,hh=inside?RH:H,follow=(size,v,p)=>Math.round(v>=size?(size-v)/2:Math.max(0,Math.min(size-v,p-v/2)));
   cam.x=follow(ww,view.width,me.x);cam.y=follow(hh,view.height,me.y);
@@ -649,7 +846,7 @@ function frame(now){
   }
   g.globalAlpha=1;
   const here=[...people.values()].filter(p=>p.room===me.room);
-  for(const o of [...(inside?HOUSES[me.room].things:[...THINGS,...snowmen]),...here].sort((a,b)=>a.y-b.y)){
+  for(const o of [...(inside?[...HOUSES[me.room].things,...giftThings()]:[...THINGS,...snowmen]),...here].sort((a,b)=>a.y-b.y)){
     if(o.t){drawThing(g,o,calm.matches?0:now);continue;}
     const x=Math.round(o.x+o.ox),y=Math.round(o.y+o.oy),side=o.dir==='left'||o.dir==='right';g.fillStyle='#1f2a4433';g.fillRect(x-6,y-2,12,3);
     g.drawImage(sprite(o.look,o.dir,!o.walk?0:o.skate?1+Math.floor(o.walk*2.2)%2:[1,0,2,0][Math.floor(o.walk*8)%4]),x-8,y-25);
